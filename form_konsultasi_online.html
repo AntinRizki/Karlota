@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <!-- <meta http-equiv="Content-Security-Policy" content="style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com;"> -->
+
+    <title>Layanan Konsultasi Online - Pusbin JFA</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+
+    <!-- Favicons -->
+    <link href="adminlte/dist/img/pusbin.png" rel="icon">
+    <link href="vesperassets/img/bpkp.png" rel="apple-touch-icon">
+
+    <!-- Google Fonts -->
+    <!-- <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet"> -->
+    <link href="vesperassets/fonts/google-font.css" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="vesperassets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="vesperassets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="vesperassets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="vesperassets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="vesperassets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="vesperassets/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link href="vesperassets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="vesperassets/vendor/remixicon/remixicon.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="adminlte/plugins/fontawesome-free/css/all.min.css">
+
+    <!-- Bootsrap-->
+     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    
+     <!-- Template Main CSS File -->
+    <link href="vesperassets/css/style.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="vesperassets/css/searchbox.css" />
+
+    <!--  -->
+    <link href="vesperassets/css/sweetalert2.min.css" rel="stylesheet">
+    <script src="vesperassets/js/sweetalert.min.js"></script>
+    <!--  -->
+
+    <!-- Google tag (gtag.js) DSU -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-41NY94SSVK"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-41NY94SSVK');
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZE7KD8CBZC"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-ZE7KD8CBZC');
+    </script>
+
+    <!-- =======================================================
+  * Template Name: Vesperr - v4.7.0
+  * Template URL: https://bootstrapmade.com/vesperr-free-bootstrap-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+    <style>
+        /* untuk menghilangkan spinner  */
+
+        .spinner {
+            display: none;
+        }
+    </style>
+    <style>
+        .input-icons i {
+            position: absolute;
+        }
+
+        .input-icons {
+            width: 100%;
+            margin-bottom: 10px;
+        }
+
+        .icon {
+            padding: 10px;
+            min-width: 40px;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+
+    <!-- <script src="https://code.jquery.com/jquery-3.5.1.min.js" crossorigin="anonymous"></script> -->
+    <script src="vesperassets/jquery/jquery-3.5.1.min.js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script> -->
+    <script src="vesperassets/js/popper.min.js"></script>
+
+    <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous"> -->
+    <!-- <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script> -->
+    <script src="vesperassets/js/bootstrap.min.js"></script>
+
+    <!-- <link href="https://cdn.jsdelivr.net/npm/summernote@0.8.18/dist/summernote-bs4.min.css" rel="stylesheet"> -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/summernote@0.8.18/dist/summernote-bs4.min.js"></script> -->
+    <!-- summernote -->
+    <link rel="stylesheet" href="adminlte/plugins/summernote/summernote-bs4.min.css">
+    <script src="adminlte/plugins/summernote/summernote-bs4.min.js"></script>
+</head>
+
+<body>
+
+    
+    <!-- ======= Header ======= -->
+    <header id="header" class="fixed-top d-flex align-items-center">
+        <div class="container d-flex align-items-center justify-content-between">
+
+            <div class="logo">
+                <h1><a href="konsultasi/konsul_online"><img src="vesperassets/img/logopusbin.jpg" alt="" class="img-fluid"></a>
+                    <a href="konsultasi/konsul_online"><img src="vesperassets/img/BPKPcek.png" alt="" class="img-fluid"></a>
+                </h1>
+            </div>
+
+            <nav id="navbar" class="navbar">
+                <ul>
+                    <li><a class="nav-link scrollto active" href="#hero">Beranda</a></li>
+                    <li><a class="nav-link scrollto" href="#about">Tentang</a></li>
+                    <!-- <li><a class="nav-link scrollto " href="#services">FAQ</a></li> -->
+                    <!-- <li><a class="nav-link scrollto" href="#team">Team</a></li> -->
+                    <!-- <li><a class="nav-link scrollto" href="#pricing">Pricing</a></li> -->
+                    <li><a class="getstarted scrollto" href="#faq">FAQ</a></li>
+                    <li><a class="nav-link scrollto" href="#form">Formulir Konsultasi</a></li>
+                    <li><a class="nav-link scrollto" href="#services">Layanan</a></li>
+                </ul>
+                <i class="bi bi-list mobile-nav-toggle"></i>
+            </nav>
+            <!-- .navbar -->
+
+        </div>
+    </header>
+     
+       
+<!--  SERVICE AREA START  -->
+
+
+        <!-- ======= Form Section ======= -->
+        <section id="form" class="form section-bg">
+            <div class="container">
+
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Formulir Konsultasi <i>Online</i></h2>
+                </div>
+
+                <div class="row">
+
+                    <div class="col-lg-1 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="contact-about">
+                            <!--    <h3>Vesperr</h3>
+              <p>Cras fermentum odio eu feugiat. Justo eget magna fermentum iaculis eu non diam phasellus. Scelerisque felis imperdiet proin fermentum leo. Amet volutpat consequat mauris nunc congue.</p>
+              <div class="social-links">
+                <a href="#" class="twitter"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+              </div> -->
+                        </div>
+                    </div>
+
+
+                    <div class="col-lg-10 col-md-12" data-aos="fade-up" data-aos-delay="300" style="border: 2px solid #00b4cc;background-color: #f7fbfe;">
+                        <form class="needs-validation form-prevent" action="konsul/create1" role="form" name="form" method="POST" enctype="multipart/form-data" novalidate>
+                            <input type="hidden" name="_token" value="d2jpxwn7U5uhkCS2674YuApgIjaZEdXVajom8cHe"> <br>
+                            <div class="create-post-wrapper">
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Nama Lengkap*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input name="nama" id="nama" type="text" class="form-control post-input" placeholder="Tuliskan nama lengkap anda" required></div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Instansi*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><select class="form-control post-input" name="instansi" id="instansi" required>
+                                                                <option value="option_select" disabled selected>Pilih Instansi</option>
+                                                                <option selected disabled hidden>Pilih salah satu</option>
+                                                                <option value="Kementerian/Lembaga/Instansi Vertikal Pemerintah Pusat">Kementerian/Lembaga/Instansi Vertikal Pemerintah Pusat</option>
+                                                                <option value="Pemerintah Daerah (Provinsi/Kabupaten/Kota)">Pemerintah Daerah (Provinsi/Kabupaten/Kota)</option>
+                                                                <option value="Aparat Pengawasan Internal Pemerintah (APIP)">Aparat Pengawasan Internal Pemerintah (APIP)</option>
+                                                                <option value="Badan Usaha Milik Negara (BUMN)">Badan Usaha Milik Negara (BUMN)</option>
+                                                                <option value="Badan Usaha Milik Daerah (BUMD)">Badan Usaha Milik Daerah (BUMD)</option>
+                                                                <option value="Badan Layanan Umum/Daerah (BLU/BLUD)">Badan Layanan Umum/Daerah (BLU/BLUD)</option>
+                                                                <option value="Badan Usaha Milik Desa/Bersama (BUMDESA/BUMDESMA)">Badan Usaha Milik Desa/Bersama (BUMDESA/BUMDESMA)</option>
+                                                                <option value="Masyarakat Umum (Lainnya)">Masyarakat Umum (Lainnya)</option>
+                                                              </select>                                            
+                                        </div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Unit Kerja*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input name="unitkerja" id="unitkerja" type="text" class="form-control post-input" id="inputunitkerja" placeholder="Tuliskan unit kerja" required></div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Jabatan*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input name="jabatan" id="jabatan" type="text" class="form-control post-input" id="inputjabatan" placeholder="Tuliskan jabatan" required></div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">wilayah*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><select class="form-control post-input" name="wilayah" id="wilayah" required>
+                                                                <option value="option_select" disabled selected>Pilih wilayah</option>
+                                                                <option selected disabled hidden>Pilih salah satu</option>
+                                                                <option value="Kabupaten Halmahera Utara">Kabupaten Halmahera Utara</option>
+                                                                <option value="Kabupaten Halmahera Barat">Kabupaten Halmahera Barat</option>
+                                                                <option value="Kabupaten Halmahera Timur">Kabupaten Halmahera Timur</option>
+                                                                <option value="Kabupaten Halmahera Selatan">Kabupaten Halmahera Selatan</option>
+                                                                <option value="Kabupaten Halmahera Tengah">Kabupaten Halmahera Tengah</option>
+                                                                <option value="Kabupaten Kepulauan Morotai">Kabupaten Kepulauan Morotai</option>
+                                                                <option value="Kabupaten Kepulauan Sula">Kabupaten Kepulauan Sula</option>
+                                                                <option value="Kabupaten Taliabu">Kabupaten Taliabu</option>
+                                                                <option value="Kota Ternate">Kota Ternate</option>
+                                                                <option value="Kota Tidore">Kota Tidore</option>
+                                                                <option value="Provinsi Maluku Utara">Provinsi Maluku Utara</option>
+                                                              </select>                                            
+                                        </div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+
+
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Nomor HP (WhatsApp)*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input name="hp" id="hp" type="text" class="form-control post-input" id="inputnohp" placeholder="Tuliskan nomor hp" required>
+                                            <span style="color: #a80000;font-size: 14px;">Mohon pastikan <b>nomor hp sudah benar</b> karena notifikasi akan dikirimkan melalui Whatsapp</span></div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Email*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input name="email" id="email" type="email" class="form-control post-input email2" placeholder="Tuliskan email" required>
+                                            <span style="color: #a80000;font-size: 14px;">Mohon pastikan <b>email sudah benar</b> karena notifikasi akan dikirimkan melalui email</span>
+                                            <span class="error2" style="color: #a80000;font-weight: bold;"></span>
+                                            <span class="error3" style="color: #a80000;font-weight: bold;"></span>
+                                        </div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Judul Permasalahan*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7">
+                                            <!-- <input name="judul" type="text" class="form-control" id="exampleInputnama" placeholder="Tuliskan judul" required> -->
+                                            <input name="judul" id="judul" type="text" class="form-control post-input" placeholder="Tuliskan Judul" required>
+                                        </div>
+                                        <!-- <div class="col-md-1"></div> -->
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <!-- <div class="col-md-1"></div> -->
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Detail Permasalahan*</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7">
+                                            <!-- <textarea name="details" class="tinymce" id="details"></textarea> -->
+                                            <!-- <span class="error" style="color: #a80000;font-weight: bold;"></span></div> -->
+                                            <!-- <div class="col-md-1"></div> -->
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="row" style="margin-bottom: 10px;">
+                                            <!-- <div class="col-md-1"></div> -->
+                                            <div class="col-md-12">
+                                                <textarea name="masalah" class="form-control post-input summernote" id="masalah"></textarea>
+                                                <span class="error" style="color: #a80000;font-weight: bold;"></span>
+                                                <!-- <div class="col-md-1"></div> -->
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Code Upload Dokumen -->
+                                <div class="form-group">
+                                    <div class="row" style="margin-bottom: 10px;">
+                                        <div class="col-md-4">
+                                            <div class="form-group">
+                                                <label style="color:black;">Lampiran Dokumen (Opsional)</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-1" style="color:black;">:</div>
+                                        <div class="col-md-7"><input type="file" name="dokumen" class="form-control" id="dokumen" accept="application/pdf"> 
+                                            <label style="color:black;font-size: 12px;"><b>*File dalam format PDF dan maksimal size file 2mb</b></label></div>
+                                    </div> <!--name="pdf" id="formFile"-->
+                                </div>
+
+
+                                     <!-- <div class="my-3">
+                                        <div class="loading">Loading</div>
+                                        <div class="error-message"></div>
+                                        <div class="sent-message">Your message has been sent. Thank you!</div>
+                                    </div> -->
+                                <!-- <div class="text-center"><button type="submit">Send Message</button></div> -->
+                                <hr>
+                                <div style="text-align: center;">
+                                    <label style="color:black;font-size: 12px;"><b>Klik tombol submit ini untuk mengirimkan pertanyaan Anda.</b></label>
+                                    <br>
+                                </div>
+                                <div class="text-center">
+                                    <br>
+                                    <button class="btn btn-info btn-lg button-prevent" type="submit" id="submitButton">
+                      <!-- spinner-border adalah component bawaan bootstrap untuk menampilakn roda berputar  -->
+                      <div class="spinner"><i role="status" class="spinner-border spinner-border-sm"></i> Submit </div>
+                      <div class="hide-text">Submit</div>
+                  </button>
+                                </div>
+                                <br>
+                        </form>
+                        </div>
+
+                        <div class="col-lg-1 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="contact-about">
+                                <!--          <h3>Vesperr</h3>
+              <p>Cras fermentum odio eu feugiat. Justo eget magna fermentum iaculis eu non diam phasellus. Scelerisque felis imperdiet proin fermentum leo. Amet volutpat consequat mauris nunc congue.</p>
+              <div class="social-links">
+                <a href="#" class="twitter"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+              </div> -->
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+        </section>
+        <br>
+        <br>
+        
+
+        <!-- End Contact Section -->
+
+        <!-- ======= Layanan Section ======= -->
+        <section id="services" class="services">
+            <div class="container">
+
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Jenis Layanan Konsultasi</h2>
+                    <p>Berikut adalah beberapa jenis layanan terkait JFA pada Aplikasi Konsultasi <i>Online</i></p>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Formasi Kebutuhan JFA</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="362" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="362" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Pengangkatan ke Dalam JFA</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="748" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="746" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Karir JFA</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="1038" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="1035" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Trouble Aplikasi Sibijak dan Bangkom</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="4060" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="1" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="4" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="4055" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Pengembangan Kompetensi</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="467" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="465" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">Uji Kompetensi</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="972" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="4" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="965" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 align-items-stretch ">
+                        <div class="icon-box text-center" data-aos="fade-up" data-aos-delay="100" style="margin-bottom:20px;height: 180px;">
+                            <h4 class="title" style="font-size:12px"><a href="">AAIPI</a></h4>
+                            <span data-purecounter-start="0" data-purecounter-end="120" data-purecounter-duration="1" style="font-size: 35px;" class="purecounter"></span>
+                            <div class="row">
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: red;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: red" ;><i>Open </i></h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="0" data-purecounter-duration="1" style="font-size: 14px;color: #fcba03;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color: #fcba03" ;>Proses</h4>
+                                </div>
+                                <div class="col col-md-4">
+                                    <span data-purecounter-start="0" data-purecounter-end="120" data-purecounter-duration="1" style="font-size: 14px;color:green;" class="purecounter"></span>
+                                    <h4 class="title" style="font-size:10px;color:green;"><i>Closed</i></h4>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- End Services Section -->
+    </main>
+    <!-- End #main -->
+
+    <!-- ======= Footer ======= -->
+    <footer id="footer">
+        <div class="container">
+            <div class="row d-flex align-items-center">
+                <div class="col-lg-6 text-lg-left text-center">
+                    <div class="copyright">
+                        &copy; <i>Copyright</i> <strong>Pusbin JFA 2022</strong>.<i> Developed by </i><b>Sibijak DevTeam</b>.
+                    </div>
+                    <div class="credits">
+                        <!-- All the links in the footer should remain intact. -->
+                        <!-- You can delete the links only if you purchased the pro version. -->
+                        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <nav class="footer-links text-lg-right text-center pt-2 pt-lg-0">
+                        <a href="#intro" class="scrollto">Beranda</a>
+                        <a href="#about" class="scrollto">Tentang</a>
+                        <a href="#faq" class="scrollto">FAQ</a>
+                        <a href="#form">Formulir</a>
+                        <a href="http://pusbinjfa.bpkp.go.id">Website Pusbin JFA</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Vendor JS Files -->
+    <script src="vesperassets/vendor/purecounter/purecounter.js"></script>
+  <script src="vesperassets/vendor/aos/aos.js "></script>
+    <script src="vesperassets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="vesperassets/vendor/glightbox/js/glightbox.min.js "></script>
+    <script src="vesperassets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="vesperassets/vendor/swiper/swiper-bundle.min.js "></script>
+    <script src="vesperassets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="/vesperassets/js/main.js "></script>
+
+    <script>
+        $(function() {
+            $('.error').hide();
+            $('#summernote').summernote({
+                placeholder: 'Tuliskan detail konsultasi',
+                tabsize: 2,
+                height: 120,
+                toolbar: [
+                    // ['style', ['style']],
+                    ['font', ['bold', 'underline']],
+                    // ['color', ['color']],
+                    ['para', ['ul', 'ol', 'paragraph']]
+                ]
+            });
+
+
+            $(document).on('click', '#submitButton', chkSubmit);
+
+            function chkSubmit() {
+                var msg = $('.summernote').val();
+                var textmsg = $.trim($(msg).text());
+                if (textmsg == '') {
+                    //alert('nogo');
+                    $('.error').show();
+                    $('.error').html('Mohon untuk mengisi detail konsultasi');
+                    return false;
+                } else {
+                    //alert(textmsg);
+                    $('.error').hide();
+                    $('.error').html('');
+                }
+            }
+        });
+    </script>
+
+    <script>
+        let postBtn = document.querySelector('.button-prevent');
+        let wrapper = document.querySelector('.create-post-wrapper');
+        let inputs = [...wrapper.querySelectorAll('.post-input')];
+
+        function validate() {
+            let isIncomplete = inputs.some(input => !input.value);
+            postBtn.disabled = isIncomplete;
+            postBtn.style.cursor = isIncomplete ? 'not-allowed' : 'pointer';
+        }
+        wrapper.addEventListener('input', validate);
+        validate();
+    </script>
+
+    <script>
+        $(function() {
+            // $('.error2').hide();
+            $('.error3').hide();
+            $(document).on('click', '#submitButton', ValidateEmail);
+
+            function ValidateEmail() {
+                const email = document.querySelector('.email'),
+                    inputEmail = document.querySelector('#email'),
+                    formatEmail = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+
+                if (inputEmail.value.match(formatEmail)) {
+                    // $('.error2').hide();
+                    // $('.error2').html('');
+                    $('.error3').hide();
+                    $('.error3').html('');
+                } else {
+                    // $('.error2').hide();
+                    $('.error3').show();
+                    $('.error3').html('Mohon untuk mengisi format email dengan benar');
+                    return false;
+                }
+            }
+        });
+    </script>
+
+    <script>
+        // jika form-prevent disubmit maka disable button-prevent dan tampilkan spinner
+        (function() {
+            $('.form-prevent').on('submit', function() {
+                $('.button-prevent').attr('disabled', 'true');
+                $('.spinner').show();
+                $('.hide-text').hide();
+            })
+        })();
+    </script>
+
+</body>
+
+</html>
